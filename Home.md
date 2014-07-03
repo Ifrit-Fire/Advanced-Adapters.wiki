@@ -2,4 +2,4 @@
 
 Suite of Adapters:
 - [ArrayBaseAdapter](https://github.com/JaySoyer/Advanced-Adapters/wiki/ArrayBaseAdapter)
-- SimpleArrayBaseAdapter
+- [SimpleArrayBaseAdapter](https://github.com/JaySoyer/Advanced-Adapters/wiki/SimpleArrayBaseAdapter)
