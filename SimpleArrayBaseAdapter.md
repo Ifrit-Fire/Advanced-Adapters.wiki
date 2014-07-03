@@ -1,1 +1,1 @@
-## SimpleArrayBaseAdapter
+## The SimpleArrayBaseAdapter
