@@ -1,5 +1,5 @@
 ## Welcome to the Advanced-Adapters wiki!
 
 Suite of Adapters:
-- ArrayBaseAdapter
+- [ArrayBaseAdapter](https://github.com/JaySoyer/Advanced-Adapters/wiki/ArrayBaseAdapter)
 - SimpleArrayBaseAdapter
