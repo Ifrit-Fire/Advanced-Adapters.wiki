@@ -7,6 +7,7 @@ Lets break down on the differences to Android's ArrayAdapter in detail:
 - [API Differences](https://github.com/JaySoyer/Advanced-Adapters/wiki/ArrayBaseAdapter#api-differences)
 - [NotifyDataSetChanged](https://github.com/JaySoyer/Advanced-Adapters/wiki/ArrayBaseAdapter#notifydatasetchanged)
 - [Layout Convenience](https://github.com/JaySoyer/Advanced-Adapters/wiki/ArrayBaseAdapter#layout-convenience)
+- [Code Example](https://github.com/JaySoyer/Advanced-Adapters/wiki/ArrayBaseAdapter#code-example)
 
 ### Filtering
 First off, all the filtering issues were resolved. You can read more about that here `insert link`. The second biggest change is how to treat adapter changes while a filtering operation is in progress. ArrayBaseAdapter follows an active filtering design.  Meaning, if you add a new item to the adapter, it will be passed through the filter and displayed to screen accordingly.  Same applies for any changes to the underlying data. It accomplishes this by just re-filtering the previous filter request.
@@ -21,3 +22,28 @@ ArrayBaseAdapter tries to be a little smarter when it comes to invoking `notifyD
 
 ### Layout Convenience
 While grabbing the LayoutInflater for a given context is pretty trivial, it's amazing how big a difference it makes when you receive it in the `getView()` and `getDropDownView()` methods.
+
+### Code Example
+```java
+public class MovieAdapter extends ArrayBaseAdapter<MovieItem> {
+	MovieAdapter(Context activity) {
+		super(activity);
+	}
+	
+	@Override
+	public View getView(LayoutInflater inflater, int position, View convertView, ViewGroup parent) {
+		if (convertView == null) {
+			//Inflate your view
+		}
+
+		//Fill your view with data
+		return convertView;
+	}
+	
+	//Easily customize your filtered results here.  Too easy!
+	@Override
+	public boolean isFilteredBy(MovieItem movie, CharSequence constraint) {
+		return movie.title.toLowerCase(Locale.US).contains(constraint.toString().toLowerCase(Locale.US));
+	}
+}
+```
