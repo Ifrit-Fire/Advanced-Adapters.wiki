@@ -1,0 +1,5 @@
+1. [Filtering](https://github.com/JaySoyer/Advanced-Adapters/wiki/ArrayBaseAdapter#filtering)
+- [API Differences](https://github.com/JaySoyer/Advanced-Adapters/wiki/ArrayBaseAdapter#api-difference- s)
+- [NotifyDataSetChanged](https://github.com/JaySoyer/Advanced-Adapters/wiki/ArrayBaseAdapter#notifydatasetchanged)
+- [Layout Convenience](https://github.com/JaySoyer/Advanced-Adapters/wiki/ArrayBaseAdapter#layout-convenience)
+- [Code Example](https://github.com/JaySoyer/Advanced-Adapters/wiki/ArrayBaseAdapter#code-example)
