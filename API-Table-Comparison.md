@@ -1,4 +1,4 @@
-Following are the List interface backed API differences:
+Following are the differences List interface backed method calls:
 
 Methods|ArrayAdapter|ArrayBaseAdapter|SimpleArrayBaseAdapter
 ---|:-:|:-:|:-:
