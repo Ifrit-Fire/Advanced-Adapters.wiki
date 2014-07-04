@@ -2,7 +2,7 @@
 
 The ArrayBaseAdapter is designed to be more flexible then Android's ArrayAdapter and was created to be it's direct replacement. The approach used with the ArrayBaseAdapter is to be a general use case for many situations, especially those focused on filtering capabilities. If filtering is not required, it's highly recommended to instead use the [SimpleArrayBaseAdapter](https://github.com/JaySoyer/Advanced-Adapters/wiki/SimpleArrayBaseAdapter).
 
-Lets break down the differences to Android's ArrayAdapter in detail:
+### Overview
 - [Filtering](https://github.com/JaySoyer/Advanced-Adapters/wiki/ArrayBaseAdapter#filtering)
 - [API Differences](https://github.com/JaySoyer/Advanced-Adapters/wiki/ArrayBaseAdapter#api-differences)
 - [NotifyDataSetChanged](https://github.com/JaySoyer/Advanced-Adapters/wiki/ArrayBaseAdapter#notifydatasetchanged)
@@ -10,7 +10,7 @@ Lets break down the differences to Android's ArrayAdapter in detail:
 - [Code Example](https://github.com/JaySoyer/Advanced-Adapters/wiki/ArrayBaseAdapter#code-example)
 
 ### Filtering
-First off, all the filtering issues were resolved. You can read more about that here `insert link`. The second biggest change is how to treat adapter changes while a filtering operation is in progress. ArrayBaseAdapter follows an active filtering design.  Meaning, if you add a new item to the adapter, it will be passed through the filter and displayed to screen accordingly.  Same applies for any changes to the underlying data. It accomplishes this by just re-filtering the previous filter request.
+Comparing to Android's ArrayAdapter; First off, all the filtering issues were resolved. You can read more about that here `insert link`. The second biggest change is how to treat adapter changes while a filtering operation is in progress. ArrayBaseAdapter follows an active filtering design.  Meaning, if you add a new item to the adapter, it will be passed through the filter and displayed to screen accordingly.  Same applies for any changes to the underlying data. It accomplishes this by just re-filtering the previous filter request.
 
 ### API Differences
 [Table Comparison](https://github.com/JaySoyer/Advanced-Adapters/wiki/API-Table-Comparison)
