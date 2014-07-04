@@ -2,7 +2,7 @@
 
 The ArrayBaseAdapter is designed to be more flexible then Android's ArrayAdapter and was created to be it's direct replacement. The approach used with the ArrayBaseAdapter is to be a general use case for many situations, especially those focused on filtering capabilities. If filtering is not required, it's highly recommended to instead use the [SimpleArrayBaseAdapter](https://github.com/JaySoyer/Advanced-Adapters/wiki/SimpleArrayBaseAdapter).
 
-Lets break down on the differences to Android's ArrayAdapter in detail:
+Lets break down the differences to Android's ArrayAdapter in detail:
 - [Filtering](https://github.com/JaySoyer/Advanced-Adapters/wiki/ArrayBaseAdapter#filtering)
 - [API Differences](https://github.com/JaySoyer/Advanced-Adapters/wiki/ArrayBaseAdapter#api-differences)
 - [NotifyDataSetChanged](https://github.com/JaySoyer/Advanced-Adapters/wiki/ArrayBaseAdapter#notifydatasetchanged)
