@@ -1,5 +1,5 @@
 ## API Differences
-Following are List API differences:
+Following are the ArrayList interface backed API differences:
 
 Methods|ArrayAdapter|ArrayBaseAdapter|SimpleArrayBaseAdapter
 ---|:-:|:-:|:-:
