@@ -14,3 +14,6 @@ As you can see the ArrayBaseAdapter adds support for several more of the ArrayLi
 
 ### NotifyDataSetChanged
 ArrayBaseAdapter tries to be a little smarter when it comes to invoking `notifyDataSetChanged()`. Many of the List interface methods return a boolean indicating if the List was actually modified or not. Why not take advantage of that? Where possible, only when the underlying ArrayList is actually modified, will the adapter signal a data set change.
+
+### Layout Convenience
+While grabbing the LayoutInflater for a given context is pretty trivial, it's amazing how big a difference it makes when you receive it in the `getView()` and `getDropDownView()` methods.
