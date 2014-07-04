@@ -1,4 +1,3 @@
-## API Differences
 Following are the ArrayList interface backed API differences:
 
 Methods|ArrayAdapter|ArrayBaseAdapter|SimpleArrayBaseAdapter
