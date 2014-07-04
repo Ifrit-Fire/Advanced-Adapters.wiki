@@ -1,4 +1,4 @@
-Following are the ArrayList interface backed API differences:
+Following are the List interface backed API differences:
 
 Methods|ArrayAdapter|ArrayBaseAdapter|SimpleArrayBaseAdapter
 ---|:-:|:-:|:-:
