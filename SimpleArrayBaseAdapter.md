@@ -15,7 +15,7 @@ SimpleArrayBaseAdapter does not support filtering. The biggest benefit from this
 ### API Differences
 [Table Comparison](https://github.com/JaySoyer/Advanced-Adapters/wiki/API-Table-Comparison)
 
-As you can see the SimpleArrayBaseAdapter adds support for several more of the ArrayList API method calls. The `setList()` method was not included as it's more of a convenience method more then a standard setter. The same behavior an be achieved by doing the following:
+As you can see the SimpleArrayBaseAdapter adds support for several more of the ArrayList API method calls. The `setList()` method was not included as it's more of a convenience method more then a standard setter. The same behavior can be achieved by doing the following:
 - setNotifyDataSetChanged(false)
 - clear()
 - addAll()
