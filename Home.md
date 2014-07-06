@@ -5,5 +5,5 @@ Suite of Adapters:
 - [SimpleArrayBaseAdapter](https://github.com/JaySoyer/Advanced-Adapters/wiki/SimpleArrayBaseAdapter)
 
 Android's ArrayAdapter:
-- List of problems, bugs, etc
-- The why on it's issues
+- [List of issues](https://github.com/JaySoyer/Advanced-Adapters/wiki/List-of-Issues-for-Android's-ArrayAdapter)
+- Issue explanation 
