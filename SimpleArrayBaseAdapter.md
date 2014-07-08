@@ -1,5 +1,3 @@
-## The SimpleArrayBaseAdapter
-
 The SimpleArrayBaseAdapter is a slightly trimmed down version of the ArrayBaseAdapter with some of the more "for your convenience" methods stripped out. As a result it's almost 50% smaller, even though it adds support for insertion. It's been designed to be an alternative to Android's ArrayAdapter in certain situations.  If filter is required, it's highly recommended to instead use the [ArrayBaseAdapter](https://github.com/JaySoyer/Advanced-Adapters/wiki/ArrayBaseAdapter).
 
 ### Overview
