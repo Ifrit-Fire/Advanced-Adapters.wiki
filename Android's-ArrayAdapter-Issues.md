@@ -1,5 +1,3 @@
-## Android's ArrayAdapter Issues
-
 ### Copy Constructor
 - Instantiating with a List makes a direct reference assignment. Externally manipulating the List directly affects the adapter. However when a filter is a applied, a new shallow copy is created...effectively changing the behavior of externally modifying the List.
 - [73259](https://code.google.com/p/android/issues/detail?id=73259) - Instantiating with a List makes a direct reference assignment which means you can create an ArrayAdapter backed by a LinkedList.
