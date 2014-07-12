@@ -6,4 +6,4 @@ Suite of Adapters:
 
 Android's ArrayAdapter:
 - [List of issues](https://github.com/JaySoyer/Advanced-Adapters/wiki/Android's-ArrayAdapter-Issues)
-- Issue explanation 
+- [Issue explanation](http://jaysoyer.wordpress.com/2014/07/08/problems-with-the-arrayadapter-filtering)
