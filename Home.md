@@ -8,4 +8,4 @@ Suite of Adapters:
 Android Specific:
 - [ArrayAdapter - Issues](https://github.com/JaySoyer/Advanced-Adapters/wiki/Android's-ArrayAdapter-Issues)
 - [ArrayAdapter - Issue Explanation](http://jaysoyer.wordpress.com/2014/07/08/problems-with-the-arrayadapter-filtering)
-- {SparseArray - Issues](https://github.com/JaySoyer/Advanced-Adapters/wiki/Android-SparseArray-Issues)
+- [SparseArray - Issues](https://github.com/JaySoyer/Advanced-Adapters/wiki/Android-SparseArray-Issues)
