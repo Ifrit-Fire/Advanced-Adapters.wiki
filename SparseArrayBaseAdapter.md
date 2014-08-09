@@ -4,6 +4,7 @@ The SparseArrayBaseAdapter is designed to a flexible and customizable solution f
 ### Overview
 - [Filtering](https://github.com/JaySoyer/Advanced-Adapters/wiki/SparseArrayBaseAdapter#filtering)
 - [API Mapping](https://github.com/JaySoyer/Advanced-Adapters/wiki/SparseArrayBaseAdapter#api-mapping)
+- [Performance](https://github.com/JaySoyer/Advanced-Adapters/wiki/SparseArrayBaseAdapter#performance)
 - [Layout Convenience](https://github.com/JaySoyer/Advanced-Adapters/wiki/SparseArrayBaseAdapter#layout-convenience)
 - [Code Example](https://github.com/JaySoyer/Advanced-Adapters/wiki/SparseArrayBaseAdapter#code-example)
 
@@ -18,7 +19,7 @@ The SparseArray assumes any `int` parameter is a key unless the method name ends
 Check [here](https://github.com/JaySoyer/Advanced-Adapters/wiki/API-Mapping-Table) for a quick table reference showing which SparseArray methods map to which adapter methods.
 
 ### Performance
-The [ArrayList](http://developer.android.com/reference/java/util/ArrayList.html) is the preferred backing for adapters because it provides constant time performance for many of the common adapter operations. Unfortunately this is not entirely the case with a SparseArray. It's important to know the big O performances for SparseArray's and how that carries over with this adapter.
+The [ArrayList](http://developer.android.com/reference/java/util/ArrayList.html) is the preferred backing for adapters because it provides constant time performance for many of the common adapter operations. Unfortunately this is not entirely the case with a SparseArray. It's important to know the big O performances for a SparseArray and how that carries over with this adapter.
 
 Generally, any method requiring an `int` position will perform in amortize constant time.  This is especially true with `getItem()` so there should be little concern when implementing the `getView()` method, however be careful when using `put()` and `remove()`.  Normally a constant time operation, if the adapter is filtered it'll perform much worse _(O(n log n))_ because it must first get the key in the filtered list.  Then it needs to search for the index of that key in the unfiltered list in order to finally do the `put()` and `remove()`.
 
