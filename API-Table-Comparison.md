@@ -1,3 +1,4 @@
+### ArrayList Adapters
 Following are the differences in List interface backed method calls:
 
 Methods|ArrayAdapter|ArrayBaseAdapter|SimpleArrayBaseAdapter
@@ -14,7 +15,16 @@ Following are additional method changes:
 
 Methods|ArrayAdapter|ArrayBaseAdapter|SimpleArrayBaseAdapter
 ---|:-:|:-:|:-:
+getFilter()|x|x| 
 getFilteredList()| |x| 
 getList()| |x|x
 setList()| |x| 
 isFilteredBy()| |x| 
+
+### SparseArray Adapters
+Following are method changes:
+Methods|SparseArrayBaseAdapter|SimpleSparseArrayBaseAdapter
+---|:-:|:-:|
+getFilter()|x| 
+getFilteredSparseArray()|x| 
+isFilteredBy()|x|
