@@ -1,4 +1,4 @@
-The following shows how a given data structure's API is mapped to it's equivalently backed adapter. Note, only non-obvious are shown. Eg, showing `put()` maps to `put()` will not be listed.
+The following shows how a given data structure's API is mapped to it's equivalently backed adapter. Note, only non-obvious are shown. Eg, showing `size()` maps to `count()` will not be listed.
 
 SparseArray|Adapter|
 ---|:-:|
