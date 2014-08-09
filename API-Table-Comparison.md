@@ -11,7 +11,7 @@ removeAll()| |x|x
 retainAll()| |x|x
 update()| |x|x
 
-Following are additional method changes:
+Following are additional method differences:
 
 Methods|ArrayAdapter|ArrayBaseAdapter|SimpleArrayBaseAdapter
 ---|:-:|:-:|:-:
@@ -22,7 +22,7 @@ setList()| |x|
 isFilteredBy()| |x| 
 
 ### SparseArray Adapters
-Following are method changes:
+Following are method differences:
 
 Methods|SparseArrayBaseAdapter|SimpleSparseArrayBaseAdapter
 ---|:-:|:-:
