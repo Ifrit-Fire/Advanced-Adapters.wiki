@@ -23,6 +23,7 @@ isFilteredBy()| |x|
 
 ### SparseArray Adapters
 Following are method changes:
+
 Methods|SparseArrayBaseAdapter|SimpleSparseArrayBaseAdapter
 ---|:-:|:-:
 getFilter()|x| 
