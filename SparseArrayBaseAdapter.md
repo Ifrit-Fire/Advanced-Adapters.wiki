@@ -17,6 +17,13 @@ The SparseArray assumes any `int` parameter is a key unless the method name ends
 
 Check [here](https://github.com/JaySoyer/Advanced-Adapters/wiki/API-Mapping-Table) for a quick table reference showing which SparseArray methods map to which adapter methods.
 
+### Performance
+The [ArrayList](http://developer.android.com/reference/java/util/ArrayList.html) is the preferred backing for adapters because it provides constant time performance for many of the common adapter operations. Unfortunately this is not entirely the case with a SparseArray. It's important to know the big O performances for SparseArray's and how that carries over with this adapter.
+
+Generally, any method requiring an `int` position will perform in amortize constant time.  This is especially true with `getItem()` so there should be little concern when implementing the `getView()` method, however be careful when using `put()` and `remove()`.  Normally a constant time operation, if the adapter is filtered it'll perform much worse _(O(n log n))_ because it must first get the key in the filtered list.  Then it needs to search for the index of that key in the unfiltered list in order to finally do the `put()` and `remove()`.
+
+Otherwise, all mutations using an `int` id _(key)_ will require a binary search which could pose some performance problems. I'm not saying to avoid those methods, but to just be aware of it.   
+
 ### Layout Convenience
 While grabbing the [LayoutInflater](http://developer.android.com/reference/android/view/LayoutInflater.html) for a given context is pretty trivial, it's amazing how big a difference it makes when you receive it in the `getView()` and `getDropDownView()` methods.
 
