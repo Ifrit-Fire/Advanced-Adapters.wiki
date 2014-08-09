@@ -3,6 +3,7 @@ The SparseArrayBaseAdapter is designed to a flexible and customizable solution f
 
 ### Overview
 - [Filtering](https://github.com/JaySoyer/Advanced-Adapters/wiki/SparseArrayBaseAdapter#filtering)
+- [API Mapping](https://github.com/JaySoyer/Advanced-Adapters/wiki/SparseArrayBaseAdapter#filtering)
 
 ### Filtering
 Using our custom filtering logic, none of the filtering issues seen with Android's adapters will be experienced; You can read more about that [here](https://github.com/JaySoyer/Advanced-Adapters/wiki/Android's-ArrayAdapter-Issues). SparseArrayBaseAdapter follows an active filtering design. Meaning, if you add a new item to a filtered adapter, it will be passed through the filter and displayed to screen accordingly. Same applies for any changes to the underlying data. It accomplishes this by just re-performing the previous filter request.
