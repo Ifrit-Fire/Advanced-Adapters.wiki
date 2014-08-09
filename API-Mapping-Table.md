@@ -1,0 +1,16 @@
+The following shows how a given data structure's API is mapped to it's equivalently backed adapter. Note, only non-obvious are shown. Eg, showing `put()` maps to `put()` will not be listed.
+
+SparseArray|Adapter|
+---|:-:|
+append()|appendWithId()|
+delete()|removeWithId()|
+get()|getItemWithId()|
+indexOfKey()|getPosition()|
+indexOfValue()|getPosition()|
+keyAt()|getItemId()|
+put()|putWithId()|
+remove()|removeWithId()|
+removeAt()|remove()|
+removeAtRange()|Not Supported|
+setValueAt()|put()|
+valueAt()|getItem()|
