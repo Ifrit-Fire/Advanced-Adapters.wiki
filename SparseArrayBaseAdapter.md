@@ -13,4 +13,4 @@ Mapping the SparseArray methods to an adapter proved a bit tricky. I wanted to k
 
 The SparseArray assumes any `int` parameter is a key unless the method name ends with _"At"_...then it's an index. While that works for the data structure _(though I'm not a fan)_ it doesn't work for an adapter. So instead, this adapter flips that logic around.  Any `int` parameter is considered a position _(index)_ unless the method name ends with _"WithId"_...then it's assumed to be an id _(key)_.  In the end this radically changed the method names between both data structure and adapter.  Though this will no doubt confuse many, I feel it's the best approach that would also cause the least amount of confusion.
 
-Check out [here](https://github.com/JaySoyer/Advanced-Adapters/wiki/API-Mapping-Table) for a quick table reference showing which SparseArray methods map to which adapter methods.
+Check [here](https://github.com/JaySoyer/Advanced-Adapters/wiki/API-Mapping-Table) for a quick table reference showing which SparseArray methods map to which adapter methods.
