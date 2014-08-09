@@ -4,6 +4,8 @@ The SparseArrayBaseAdapter is designed to a flexible and customizable solution f
 ### Overview
 - [Filtering](https://github.com/JaySoyer/Advanced-Adapters/wiki/SparseArrayBaseAdapter#filtering)
 - [API Mapping](https://github.com/JaySoyer/Advanced-Adapters/wiki/SparseArrayBaseAdapter#api-mapping)
+- [Layout Convenience](https://github.com/JaySoyer/Advanced-Adapters/wiki/SparseArrayBaseAdapter#layout-convenience)
+- [Code Example](https://github.com/JaySoyer/Advanced-Adapters/wiki/SparseArrayBaseAdapter#code-example)
 
 ### Filtering
 Using the Advanced-Adapters custom filtering logic, none of the filtering issues seen with Android's adapters will be experienced; You can read more about that [here](https://github.com/JaySoyer/Advanced-Adapters/wiki/Android's-ArrayAdapter-Issues). SparseArrayBaseAdapter follows an active filtering design. Meaning, if you add a new item to a filtered adapter, it will be passed through the filter and displayed to the screen accordingly. Same applies for any changes to the underlying data. It accomplishes this by just re-performing the previous filter request.
@@ -17,3 +19,28 @@ Check [here](https://github.com/JaySoyer/Advanced-Adapters/wiki/API-Mapping-Tabl
 
 ### Layout Convenience
 While grabbing the [LayoutInflater](http://developer.android.com/reference/android/view/LayoutInflater.html) for a given context is pretty trivial, it's amazing how big a difference it makes when you receive it in the `getView()` and `getDropDownView()` methods.
+
+### Code Example
+```java
+class MovieAdapter extends SparseArrayBaseAdapter<MovieItem> {
+	public MovieAdapter(Context activity) {
+		super(activity);
+	}
+
+	@Override
+	public View getView(LayoutInflater inflater, int position, View convertView, ViewGroup parent) {
+		if (convertView == null) {
+			//Inflate your view
+		}
+
+		//Fill your view with data
+		return convertView;
+	}
+
+	//Easily customize your filtered results here.  Too easy!
+	@Override
+	protected boolean isFilteredBy(int keyId, MovieItem item, CharSequence constraint) {
+		return item.title.toLowerCase(Locale.US).contains(constraint.toString().toLowerCase(Locale.US));
+	}
+}
+```
