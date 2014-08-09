@@ -8,7 +8,7 @@ The ArrayBaseAdapter is designed to be more flexible then Android's ArrayAdapter
 - [Code Example](https://github.com/JaySoyer/Advanced-Adapters/wiki/ArrayBaseAdapter#code-example)
 
 ### Filtering
-Comparing to Android's ArrayAdapter; All the filtering issues were resolved. You can read more about that [here](https://github.com/JaySoyer/Advanced-Adapters/wiki/Android's-ArrayAdapter-Issues). The next biggest change is how to treat adapter changes while a filtering operation is in progress. ArrayBaseAdapter follows an active filtering design.  Meaning, if you add a new item to a filtered adapter, it will be passed through the filter and displayed to screen accordingly.  Same applies for any changes to the underlying data. It accomplishes this by just re-filtering the previous filter request.
+Comparing to Android's ArrayAdapter; All the filtering issues were resolved. You can read more about that [here](https://github.com/JaySoyer/Advanced-Adapters/wiki/Android's-ArrayAdapter-Issues). The next biggest change is how to treat adapter changes while a filtering operation is in progress. ArrayBaseAdapter follows an active filtering design.  Meaning, if you add a new item to a filtered adapter, it will be passed through the filter and displayed to screen accordingly.  Same applies for any changes to the underlying data. It accomplishes this by just performing the previous filter request.
 
 ### API Differences
 [Table Comparison](https://github.com/JaySoyer/Advanced-Adapters/wiki/API-Table-Comparison)
