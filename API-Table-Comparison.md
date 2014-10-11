@@ -20,12 +20,3 @@ getFilteredList()| |x|
 getList()| |x|x
 setList()| |x| 
 isFilteredBy()| |x| 
-
-### SparseArray Adapters
-Following are method differences:
-
-Methods|SparseArrayBaseAdapter|SimpleSparseArrayBaseAdapter
----|:-:|:-:
-getFilter()|x| 
-getFilteredSparseArray()|x| 
-isFilteredBy()|x|
