@@ -1,6 +1,6 @@
 The following shows how a SparseArray data structure's API is mapped to it's equivalently backed adapter. Note, only non-obvious are shown. Eg, showing `size()` maps to `count()` will not be listed.
 
-SparseArray|Adapter|
+SparseArray|(NF)SparseAdapter|
 ---|:-:|
 append()|appendWithId()|
 delete()|removeWithId()|
