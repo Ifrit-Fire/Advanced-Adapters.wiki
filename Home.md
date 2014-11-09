@@ -9,4 +9,4 @@ Suite of Adapters:
 - [NFJSONAdapter]()
 
 Android Specific:
-- [ArrayAdapter - Issue Explanation](http://jaysoyer.wordpress.com/2014/07/08/problems-with-the-arrayadapter-filtering)
+- [ArrayAdapter - Issue Explanation](http://www.jaysoyer.com/2014/07/filtering-problems-arrayadapter/)
