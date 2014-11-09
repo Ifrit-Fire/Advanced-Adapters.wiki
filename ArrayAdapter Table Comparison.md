@@ -1,7 +1,7 @@
 ### ArrayList Adapters
 Following are the differences in List interface backed method calls:
 
-Methods|ArrayAdapter|ArrayBaseAdapter|SimpleArrayBaseAdapter
+Methods|ArrayAdapter|AbsArrayAdapter|NFArrayAdapter
 ---|:-:|:-:|:-:
 contains()| |x|x
 containsAll()| |x|x
@@ -13,7 +13,7 @@ update()| |x|x
 
 Following are additional method differences:
 
-Methods|ArrayAdapter|ArrayBaseAdapter|SimpleArrayBaseAdapter
+Methods|ArrayAdapter|AbsArrayAdapter|NFArrayAdapter
 ---|:-:|:-:|:-:
 getFilter()|x|x| 
 getFilteredList()| |x| 
