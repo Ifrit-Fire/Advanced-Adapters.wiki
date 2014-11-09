@@ -15,4 +15,5 @@
 **Misc**
 - [Active Filtering](http://www.jaysoyer.com/2014/07/active-filtering-androids-arrayadapter/)
 - [Android's ArrayAdapter - Filtering Problems Explained](http://www.jaysoyer.com/2014/07/filtering-problems-arrayadapter/)
-- [Construction Issues with Android's ArrayAdapter](http://www.jaysoyer.com/2014/07/constructor-woes-androids-arrayadapter/)
+- [Android's ArrayAdapter - Construction Issues](http://www.jaysoyer.com/2014/07/constructor-woes-androids-arrayadapter/)
+- [Android's ArrayAdapter - Saving State](http://www.jaysoyer.com/2014/07/saving-state-androids-arrayadapter/)
