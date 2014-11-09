@@ -12,8 +12,10 @@
 - [JSONAdapter](http://www.jaysoyer.com/2014/11/jsonadapter-jsonarray-backed-adapters/)
 - [NFJSONAdapter](http://www.jaysoyer.com/2014/11/jsonadapter-jsonarray-backed-adapters/)
 
+**Android**
+- [ArrayAdapter - Filtering Problems Explained](http://www.jaysoyer.com/2014/07/filtering-problems-arrayadapter/)
+- [ArrayAdapter - Construction Issues](http://www.jaysoyer.com/2014/07/constructor-woes-androids-arrayadapter/)
+- [ArrayAdapter - Saving State](http://www.jaysoyer.com/2014/07/saving-state-androids-arrayadapter/)
+
 **Misc**
 - [Active Filtering](http://www.jaysoyer.com/2014/07/active-filtering-androids-arrayadapter/)
-- [Android's ArrayAdapter - Filtering Problems Explained](http://www.jaysoyer.com/2014/07/filtering-problems-arrayadapter/)
-- [Android's ArrayAdapter - Construction Issues](http://www.jaysoyer.com/2014/07/constructor-woes-androids-arrayadapter/)
-- [Android's ArrayAdapter - Saving State](http://www.jaysoyer.com/2014/07/saving-state-androids-arrayadapter/)
