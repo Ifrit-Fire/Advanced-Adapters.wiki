@@ -11,6 +11,7 @@ removeAll()| |x|x
 retainAll()| |x|x
 update()| |x|x
 
+
 Following are additional method differences:
 
 Methods|ArrayAdapter|AbsArrayAdapter|NFArrayAdapter
