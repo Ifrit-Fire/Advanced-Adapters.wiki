@@ -18,4 +18,5 @@
 - [ArrayAdapter - Saving State](http://www.jaysoyer.com/2014/07/saving-state-androids-arrayadapter/)
 
 **Misc**
+- [Getting Started](https://github.com/JaySoyer/Advanced-Adapters/wiki/Getting-Started/)
 - [Active Filtering](http://www.jaysoyer.com/2014/07/active-filtering-androids-arrayadapter/)
