@@ -13,7 +13,7 @@ Unfortunately the module import process isn't always 100% perfect. Here are some
 1. On the left column, under **Modules**; select **app** (or the equivalent name of your main application)
   1. Under **Properties** tab: Ensure source and target compatibility are set to 1.7
   1. Under **Properties** tab: Take note of the **Build Tools Version**
-1. On the left column, under **Modules**; select lib (or the equivalent name used for the Advanced-Adapters module)
+1. On the left column, under **Modules**; select **lib** (or the equivalent name used for the Advanced-Adapters module)
   1. Under **Properties** tab: Ensure the **Build Tools Version** matches that of your apps.
   1. Under **Properties** tab: Ensure source and target compatibility are set to 1.7
 1. Ensure your project's **settings.gradle** file has the module name listed in the `include` statement. Eg: `include: ':app', ':lib'`
