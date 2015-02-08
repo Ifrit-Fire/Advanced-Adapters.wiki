@@ -4,6 +4,7 @@
 - [AbsArrayAdapter](http://www.jaysoyer.com/2014/07/arrayadapter-replacements/)
 - [NFArrayAdapter](http://www.jaysoyer.com/2014/07/arrayadapter-replacements/)
 - [RolodexArrayAdapter]()
+- [NFRolodexArrayAdapter]()
 
 **SparseArray Backed**
 - [SparseAdapter](http://www.jaysoyer.com/2014/08/sparseadapter-android/)
