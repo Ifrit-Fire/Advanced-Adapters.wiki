@@ -14,6 +14,9 @@
 - [JSONAdapter](http://www.jaysoyer.com/2014/11/jsonadapter-jsonarray-backed-adapters/)
 - [NFJSONAdapter](http://www.jaysoyer.com/2014/11/jsonadapter-jsonarray-backed-adapters/)
 
+**Support Adapters**
+- [PatchedExpandableListAdapter](http://www.jaysoyer.com/2015/02/patching-expandablelistview-adapter/)
+
 **Android**
 - [ArrayAdapter - Filtering Problems Explained](http://www.jaysoyer.com/2014/07/filtering-problems-arrayadapter/)
 - [ArrayAdapter - Construction Issues](http://www.jaysoyer.com/2014/07/constructor-woes-androids-arrayadapter/)
