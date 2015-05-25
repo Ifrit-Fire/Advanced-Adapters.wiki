@@ -1,5 +1,12 @@
-# Android Studio - Module Import
-For purposes of these instructions, **{AA}** will be the path to the Advanced-Adapters repo.
+## Gradle Dependency
+The recommended way to obtain the library is via the AAR in jCenter.
+
+    dependencies {
+        compile 'com.jaysoyer.lib:advanced-adapters:15.3'
+    }
+
+## Module Import
+Alternatively, you can clone then import the module directly. For purposes of these instructions, **{AA}** will be the path to the Advanced-Adapters repo.
 
 1. Open an existing project which you would like to use Advanced-Adapters with.
 1. Select **File -> Import Module**
